@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speisekarte — Tischwerk Zürich-Wipkingen</title>
+  <meta name="description" content="Aktuelle Speisekarte des Tischwerk: Mittagsmenü, Abendkarte, Sonntagsbrunch und Weine. Saisonal, regional, wöchentlich wechselnd.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Speisekarte — Tischwerk Zürich">
+  <meta property="og:description" content="Mittagsmenü ab CHF 24.50, Abendkarte mit saisonalen Gerichten, Sonntagsbrunch und eine kurze, feine Weinkarte.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80">
+  <meta property="og:locale" content="de_CH">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header scrolled" role="banner">
+    <div class="container">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="index.html" class="nav-logo">Tischwerk</a>
+        <ul class="nav-links" role="list">
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="speisekarte.html" aria-current="page">Speisekarte</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <a href="reservierung.html" class="btn btn-outline nav-cta">Reservieren</a>
+        <button class="nav-hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="nav-mobile-menu" id="mobile-menu" aria-label="Mobile Navigation">
+    <a href="ueber-uns.html">Über uns</a>
+    <a href="speisekarte.html">Speisekarte</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="reservierung.html" class="btn btn-primary">Tisch reservieren</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div
+        class="page-hero-bg"
+        style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80');"
+        role="img"
+        aria-label="Sorgfältig angerichtetes Saisongericht"
+      ></div>
+      <div class="container page-hero-content">
+        <span class="section-label reveal">Saisonal &amp; Regional</span>
+        <h1 class="reveal reveal-delay-1" style="text-align: center; margin: var(--space-xs) auto var(--space-sm);">
+          Speisekarte
+        </h1>
+        <div class="ornament reveal reveal-delay-2" style="justify-content: center; max-width: 300px; margin: 0 auto;">
+          <div class="ornament-diamond"></div>
+        </div>
+        <p class="reveal reveal-delay-3" style="text-align: center; font-style: italic; color: var(--text-muted); font-family: var(--font-display); font-size: 1.1rem; margin-top: var(--space-sm);">
+          Die Karte wechselt wöchentlich.
+        </p>
+      </div>
+    </div>
+
+    <!-- SPEISEKARTE -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Tabs -->
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menü-Kategorien">
+          <button
+            class="menu-tab active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="tab-mittagsmenu"
+            data-tab="tab-mittagsmenu"
+            id="btn-mittagsmenu"
+          >Mittagsmenü</button>
+          <button
+            class="menu-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-abendkarte"
+            data-tab="tab-abendkarte"
+            id="btn-abendkarte"
+          >Abendkarte</button>
+          <button
+            class="menu-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-brunch"
+            data-tab="tab-brunch"
+            id="btn-brunch"
+          >Sonntagsbrunch</button>
+          <button
+            class="menu-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-wein"
+            data-tab="tab-wein"
+            id="btn-wein"
+          >Weinkarte</button>
+        </div>
+
+        <!-- Tab: Mittagsmenü -->
+        <div
+          class="menu-panel active reveal"
+          id="tab-mittagsmenu"
+          role="tabpanel"
+          aria-labelledby="btn-mittagsmenu"
+        >
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl);">
+            <div>
+              <div class="menu-section">
+                <div class="menu-category">Dienstag &amp; Mittwoch</div>
+
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Kürbissuppe</span>
+                    <span class="menu-item-desc">mit Kürbiskernöl und Crème fraîche</span>
+                  </div>
+                </div>
+                <div style="text-align: center; padding: var(--space-xs) 0; color: var(--text-faint); font-style: italic; font-size: 0.8rem;">— oder —</div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Blattsalat mit Ziegenkäse</span>
+                    <span class="menu-item-desc">geröstete Walnüsse, Honigdressing</span>
+                  </div>
+                </div>
+
+                <div style="height: var(--space-md);"></div>
+
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Geschmorte Pouletschenkel</span>
+                    <span class="menu-item-desc">Wurzelgemüse, Thymianjus, Kartoffelpüree</span>
+                  </div>
+                </div>
+                <div style="text-align: center; padding: var(--space-xs) 0; color: var(--text-faint); font-style: italic; font-size: 0.8rem;">Dienstag</div>
+
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Zander auf Linsen-Ragout</span>
+                    <span class="menu-item-desc">Beluga-Linsen, Sellerierahm, Zitronengras</span>
+                  </div>
+                </div>
+                <div style="text-align: center; padding: var(--space-xs) 0; color: var(--text-faint); font-style: italic; font-size: 0.8rem;">Mittwoch</div>
+              </div>
+            </div>
+
+            <div>
+              <div class="menu-section">
+                <div class="menu-category">Donnerstag &amp; Freitag</div>
+
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Randen-Carpaccio</span>
+                    <span class="menu-item-desc">Ziegenkäse, Pistazien, Balsamico-Reduktion</span>
+                  </div>
+                </div>
+                <div style="text-align: center; padding: var(--space-xs) 0; color: var(--text-faint); font-style: italic; font-size: 0.8rem;">— oder —</div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Gazpacho</span>
+                    <span class="menu-item-desc">kalt, mit Focaccia vom Vortag</span>
+                  </div>
+                </div>
+
+                <div style="height: var(--space-md);"></div>
+
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Rindsgulasch mit Spätzli</span>
+                    <span class="menu-item-desc">langsam geschmort, Gewürzjus, Rauchmandeln</span>
+                  </div>
+                </div>
+                <div style="text-align: center; padding: var(--space-xs) 0; color: var(--text-faint); font-style: italic; font-size: 0.8rem;">Donnerstag</div>
+
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Zanderfilet mit Beurre Blanc</span>
+                    <span class="menu-item-desc">Fenchel, Zitrus, grüne Bohnen</span>
+                  </div>
+                </div>
+                <div style="text-align: center; padding: var(--space-xs) 0; color: var(--text-faint); font-style: italic; font-size: 0.8rem;">Freitag</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: var(--space-xl); text-align: center; padding: var(--space-lg); background: var(--bg-surface); border: 1px solid var(--border);">
+            <p style="font-family: var(--font-display); font-size: 1.8rem; font-style: italic; color: var(--accent); margin-bottom: var(--space-xs);">CHF 24.50</p>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Wochenmenü inkl. Suppe oder Salat und Hauptgang — Dienstag bis Freitag, 11:30–14:00</p>
+          </div>
+        </div>
+
+        <!-- Tab: Abendkarte -->
+        <div
+          class="menu-panel"
+          id="tab-abendkarte"
+          role="tabpanel"
+          aria-labelledby="btn-abendkarte"
+          hidden
+        >
+          <div class="menu-section">
+            <div class="menu-category">Vorspeisen</div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Tatar vom Rind</span>
+                <span class="menu-item-desc">Eigelb, Kapern, Schalotten, Röstbrot vom Sauerteig</span>
+              </div>
+              <span class="menu-item-price">18.–</span>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Burrata</span>
+                <span class="menu-item-desc">geröstete Peperoni, Basilikumöl, Fleur de Sel</span>
+              </div>
+              <span class="menu-item-price">16.–</span>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Suppe nach Saison</span>
+                <span class="menu-item-desc">täglich wechselnd, bitte beim Service nachfragen</span>
+              </div>
+              <span class="menu-item-price">14.–</span>
+            </div>
+          </div>
+
+          <div class="menu-section">
+            <div class="menu-category">Hauptgänge</div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Entrecôte vom Grill</span>
+                <span class="menu-item-desc">Café-de-Paris-Butter, Pommes frites, Saison-Salat</span>
+              </div>
+              <span class="menu-item-price">42.–</span>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Risotto mit Pilzen</span>
+                <span class="menu-item-desc">Parmesan, Trüffelöl, frische Kräuter — <em style="color: var(--accent); font-size: 0.78rem;">vegetarisch</em></span>
+              </div>
+              <span class="menu-item-price">32.–</span>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Lachsforelle aus dem Bachtel</span>
+                <span class="menu-item-desc">Fenchel, Zitrus-Beurre-Blanc, Kartoffeln</span>
+              </div>
+              <span class="menu-item-price">36.–</span>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Geschmorte Lammschulter</span>
+                <span class="menu-item-desc">Polenta, Rosmaringemüse, Jus</span>
+              </div>
+              <span class="menu-item-price">38.–</span>
+            </div>
+          </div>
+
+          <div class="menu-section">
+            <div class="menu-category">Desserts</div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Crème brûlée</span>
+                <span class="menu-item-desc">Vanille, karamellisierte Kruste</span>
+              </div>
+              <span class="menu-item-price">12.–</span>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Schokoladenkuchen</span>
+                <span class="menu-item-desc">warmer Kern, geschlagener Rahm, saisonale Beeren</span>
+              </div>
+              <span class="menu-item-price">14.–</span>
+            </div>
+          </div>
+
+          <p class="menu-note">Alle Preise in CHF inkl. MwSt. Änderungen je nach Saison und Verfügbarkeit vorbehalten. Bitte informiere uns bei Allergien oder Unverträglichkeiten.</p>
+        </div>
+
+        <!-- Tab: Sonntagsbrunch -->
+        <div
+          class="menu-panel"
+          id="tab-brunch"
+          role="tabpanel"
+          aria-labelledby="btn-brunch"
+          hidden
+        >
+          <div style="max-width: 680px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+              <h2 style="font-family: var(--font-display); font-size: 2.2rem; font-style: italic; margin-bottom: var(--space-xs);">Sonntagsbrunch</h2>
+              <p style="font-family: var(--font-display); font-size: 1.8rem; color: var(--accent); font-style: italic;">CHF 45.– pro Person</p>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: var(--space-xs);">Jeden Sonntag von 10:00 bis 15:00 Uhr</p>
+            </div>
+
+            <div class="menu-section">
+              <div class="menu-category">Das Buffet umfasst</div>
+
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="menu-item-name">Hausgemachtes Brot &amp; Zubehör</span>
+                  <span class="menu-item-desc">Sauerteig, Dinkel, Bauernbrot — mit Butter, hausgemachten Konfitüren und Honig</span>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="menu-item-name">Charcuterie &amp; Käse</span>
+                  <span class="menu-item-desc">Auswahl regionaler Wurstwaren und Käse vom Brett</span>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="menu-item-name">Eierspeisen</span>
+                  <span class="menu-item-desc">Scrambled Eggs, Spiegeleier oder pochiert — nach Wunsch</span>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="menu-item-name">Süsses</span>
+                  <span class="menu-item-desc">Croissants, Gipfeli, saisonales Kompott</span>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="menu-item-name">Getränke</span>
+                  <span class="menu-item-desc">Frischer Orangensaft, Kaffee, Tee inklusive</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="text-align: center; margin-top: var(--space-xl);">
+              <p style="font-style: italic; color: var(--text-muted); margin-bottom: var(--space-lg); font-size: 0.95rem;">
+                Reservation für den Sonntagsbrunch empfohlen — der Tischwerk ist meist ausgebucht.
+              </p>
+              <a href="reservierung.html" class="btn btn-primary">Tisch reservieren</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab: Wein -->
+        <div
+          class="menu-panel"
+          id="tab-wein"
+          role="tabpanel"
+          aria-labelledby="btn-wein"
+          hidden
+        >
+          <div style="max-width: 680px; margin: 0 auto;">
+            <div class="menu-section">
+              <div class="menu-category">Weissweine</div>
+
+              <div class="wine-item">
+                <div>
+                  <div class="wine-name">Riesling-Sylvaner, Weingut Donatsch</div>
+                  <span class="wine-origin">Malans GR, Schweiz</span>
+                </div>
+                <div class="wine-price-glass">
+                  <span class="wine-price-label">Glas</span>
+                  CHF 8.–
+                </div>
+                <div class="wine-price-bottle">
+                  <span class="wine-price-label">Flasche</span>
+                  CHF 42.–
+                </div>
+              </div>
+
+              <div class="wine-item">
+                <div>
+                  <div class="wine-name">Muscadet de Sèvre et Maine</div>
+                  <span class="wine-origin">Loire, Frankreich</span>
+                </div>
+                <div class="wine-price-glass">
+                  <span class="wine-price-label">Glas</span>
+                  CHF 9.–
+                </div>
+                <div class="wine-price-bottle">
+                  <span class="wine-price-label">Flasche</span>
+                  CHF 48.–
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-section">
+              <div class="menu-category">Rotweine</div>
+
+              <div class="wine-item">
+                <div>
+                  <div class="wine-name">Pinot Noir, Weingut Gantenbein</div>
+                  <span class="wine-origin">Fläsch GR, Schweiz</span>
+                </div>
+                <div class="wine-price-glass">
+                  <span class="wine-price-label">Glas</span>
+                  CHF 12.–
+                </div>
+                <div class="wine-price-bottle">
+                  <span class="wine-price-label">Flasche</span>
+                  CHF 65.–
+                </div>
+              </div>
+
+              <div class="wine-item">
+                <div>
+                  <div class="wine-name">Barbera d'Asti Superiore</div>
+                  <span class="wine-origin">Piemont, Italien</span>
+                </div>
+                <div class="wine-price-glass">
+                  <span class="wine-price-label">Glas</span>
+                  CHF 10.–
+                </div>
+                <div class="wine-price-bottle">
+                  <span class="wine-price-label">Flasche</span>
+                  CHF 52.–
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-section">
+              <div class="menu-category">Rosé &amp; Schaumwein</div>
+
+              <div class="wine-item">
+                <div>
+                  <div class="wine-name">Rosé de Provence</div>
+                  <span class="wine-origin">Provence, Frankreich</span>
+                </div>
+                <div class="wine-price-glass">
+                  <span class="wine-price-label">Glas</span>
+                  CHF 9.–
+                </div>
+                <div class="wine-price-bottle">
+                  <span class="wine-price-label">Flasche</span>
+                  CHF 45.–
+                </div>
+              </div>
+
+              <div class="wine-item">
+                <div>
+                  <div class="wine-name">Brut NV, Champagne</div>
+                  <span class="wine-origin">Reims, Frankreich</span>
+                </div>
+                <div class="wine-price-glass">
+                  <span class="wine-price-label">Glas</span>
+                  CHF 12.–
+                </div>
+                <div class="wine-price-bottle">
+                  <span class="wine-price-label">Flasche</span>
+                  CHF 62.–
+                </div>
+              </div>
+            </div>
+
+            <p class="menu-note">
+              Unsere Weinkarte wechselt regelmässig. Frag uns nach der aktuellen Auswahl — Nina berät dich gerne.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight" style="text-align: center; border-top: 1px solid var(--border);">
+      <div class="container">
+        <div class="reveal">
+          <p style="font-size: 0.85rem; color: var(--text-faint); font-style: italic; margin-bottom: var(--space-md);">
+            Allergien oder Unverträglichkeiten? Bitte beim Reservieren oder direkt beim Service erwähnen.
+          </p>
+          <a href="reservierung.html" class="btn btn-primary">Tisch reservieren</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Tischwerk</a>
+          <p>Saisonales Quartier-Bistro in Zürich-Wipkingen. Ehrliche Küche, direkte Wege.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul role="list">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="speisekarte.html">Speisekarte</a></li>
+            <li><a href="reservierung.html">Reservierung</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Öffnungszeiten</h4>
+          <ul role="list">
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Mo: Ruhetag</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Di–Fr: 11:30–14:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Di–Fr: 18:00–22:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Sa: 18:00–23:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">So: 10:00–15:00 (Brunch)</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <address>
+            Röschibachstrasse 28<br>8037 Zürich<br><br>
+            <a href="tel:+41445678901">044 567 89 01</a><br>
+            <a href="mailto:hallo@tischwerk-zuerich.ch">hallo@tischwerk-zuerich.ch</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Tischwerk, Marco &amp; Nina Frei. Alle Rechte vorbehalten.</p>
+        <div class="footer-legal">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

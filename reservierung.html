@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservierung — Tischwerk Zürich-Wipkingen</title>
+  <meta name="description" content="Tisch im Tischwerk reservieren: Online-Formular für Reservierungen. Bestätigung innerhalb 24 Stunden. Röschibachstrasse 28, 8037 Zürich.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Reservierung — Tischwerk Zürich">
+  <meta property="og:description" content="Reserviere deinen Tisch im Tischwerk, Zürich-Wipkingen. Wir bestätigen innerhalb 24 Stunden.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80">
+  <meta property="og:locale" content="de_CH">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header scrolled" role="banner">
+    <div class="container">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="index.html" class="nav-logo">Tischwerk</a>
+        <ul class="nav-links" role="list">
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="speisekarte.html">Speisekarte</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <a href="reservierung.html" class="btn btn-outline nav-cta" aria-current="page">Reservieren</a>
+        <button class="nav-hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="nav-mobile-menu" id="mobile-menu" aria-label="Mobile Navigation">
+    <a href="ueber-uns.html">Über uns</a>
+    <a href="speisekarte.html">Speisekarte</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="reservierung.html" class="btn btn-primary">Tisch reservieren</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="container page-hero-content">
+        <span class="section-label reveal">Online Reservierung</span>
+        <h1 class="reveal reveal-delay-1" style="text-align: center; margin: var(--space-xs) auto var(--space-sm);">
+          Reserviere deinen Tisch
+        </h1>
+        <div class="ornament reveal reveal-delay-2" style="justify-content: center; max-width: 300px; margin: 0 auto;">
+          <div class="ornament-diamond"></div>
+        </div>
+        <p class="reveal reveal-delay-3" style="text-align: center; color: var(--text-muted); margin-top: var(--space-sm);">
+          Wir bestätigen deine Reservation innerhalb von 24 Stunden per E-Mail.
+        </p>
+      </div>
+    </div>
+
+    <!-- FORM SECTION -->
+    <section class="section">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 380px; gap: var(--space-2xl); align-items: start;">
+
+          <!-- FORM -->
+          <div class="reveal">
+            <form class="demo-form" novalidate aria-label="Reservierungsformular">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="name">
+                    Name <span class="required" aria-label="Pflichtfeld">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Vor- und Nachname"
+                    autocomplete="name"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="email">
+                    E-Mail <span class="required" aria-label="Pflichtfeld">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-input"
+                    placeholder="deine@email.ch"
+                    autocomplete="email"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="telefon">Telefon</label>
+                <input
+                  type="tel"
+                  id="telefon"
+                  name="telefon"
+                  class="form-input"
+                  placeholder="044 123 45 67"
+                  autocomplete="tel"
+                >
+              </div>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="datum">
+                    Datum <span class="required" aria-label="Pflichtfeld">*</span>
+                  </label>
+                  <input
+                    type="date"
+                    id="datum"
+                    name="datum"
+                    class="form-input"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="uhrzeit">
+                    Uhrzeit <span class="required" aria-label="Pflichtfeld">*</span>
+                  </label>
+                  <select id="uhrzeit" name="uhrzeit" class="form-select" required>
+                    <option value="" disabled selected>Uhrzeit wählen</option>
+                    <optgroup label="Mittagessen (Di–Fr)">
+                      <option value="11:30">11:30</option>
+                      <option value="12:00">12:00</option>
+                      <option value="12:30">12:30</option>
+                    </optgroup>
+                    <optgroup label="Abendessen">
+                      <option value="18:00">18:00</option>
+                      <option value="18:30">18:30</option>
+                      <option value="19:00">19:00</option>
+                      <option value="19:30">19:30</option>
+                      <option value="20:00">20:00</option>
+                      <option value="20:30">20:30</option>
+                      <option value="21:00">21:00</option>
+                      <option value="21:30">21:30</option>
+                    </optgroup>
+                    <optgroup label="Sonntagsbrunch">
+                      <option value="10:00">10:00</option>
+                      <option value="10:30">10:30</option>
+                      <option value="11:00">11:00</option>
+                      <option value="11:30">11:30 (So)</option>
+                      <option value="12:00">12:00 (So)</option>
+                    </optgroup>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="personen">
+                  Anzahl Personen <span class="required" aria-label="Pflichtfeld">*</span>
+                </label>
+                <select id="personen" name="personen" class="form-select" required>
+                  <option value="" disabled selected>Bitte wählen</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 Personen</option>
+                  <option value="3">3 Personen</option>
+                  <option value="4">4 Personen</option>
+                  <option value="5">5 Personen</option>
+                  <option value="6">6 Personen</option>
+                  <option value="7">7 Personen</option>
+                  <option value="8">8 Personen</option>
+                </select>
+                <p class="form-hint">Grössere Gruppen (9+) bitte direkt per Telefon anfragen.</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="bemerkungen">Bemerkungen</label>
+                <textarea
+                  id="bemerkungen"
+                  name="bemerkungen"
+                  class="form-textarea"
+                  placeholder="Allergien, Kinderstuhl, besondere Anlässe, vegetarische Wünsche…"
+                  rows="4"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--space-sm);">
+                Reservation anfragen
+              </button>
+            </form>
+
+            <div class="info-box">
+              <p><strong>Wichtig:</strong> Diese Reservation ist eine Anfrage, keine sofortige Bestätigung. Wir melden uns innerhalb von 24 Stunden per E-Mail. Für dringende Anfragen: <a href="tel:+41445678901" style="color: var(--accent);">044 567 89 01</a></p>
+            </div>
+          </div>
+
+          <!-- INFO SIDEBAR -->
+          <div style="display: flex; flex-direction: column; gap: var(--space-lg); position: sticky; top: calc(var(--nav-height) + var(--space-lg));">
+
+            <div class="card card--surface reveal reveal-delay-1">
+              <span class="section-label" style="margin-bottom: var(--space-sm);">Lieber direkt?</span>
+              <p style="font-family: var(--font-display); font-size: 1.4rem; font-style: italic; color: var(--accent); margin-bottom: var(--space-xs);">
+                <a href="tel:+41445678901" style="color: var(--accent);">044 567 89 01</a>
+              </p>
+              <p style="font-size: 0.85rem; color: var(--text-muted); max-width: none;">
+                Ruf uns während der Öffnungszeiten an — wir nehmen deine Reservation gerne telefonisch entgegen.
+              </p>
+            </div>
+
+            <div class="card card--surface reveal reveal-delay-2">
+              <span class="section-label" style="margin-bottom: var(--space-sm);">Öffnungszeiten</span>
+              <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                <div class="hours-row" style="border-color: var(--border);">
+                  <span class="hours-day">Montag</span>
+                  <span class="hours-closed">Ruhetag</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-day">Di–Fr</span>
+                  <span class="hours-time" style="font-size: 0.85rem;">11:30–14:00</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-day">Di–Fr</span>
+                  <span class="hours-time" style="font-size: 0.85rem;">18:00–22:00</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-day">Samstag</span>
+                  <span class="hours-time" style="font-size: 0.85rem;">18:00–23:00</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-day">Sonntag</span>
+                  <span class="hours-time" style="font-size: 0.85rem;">10:00–15:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card--surface reveal reveal-delay-3">
+              <span class="section-label" style="margin-bottom: var(--space-sm);">Standort</span>
+              <address style="font-style: normal; font-size: 0.9rem; color: var(--text-muted); line-height: 1.8;">
+                Röschibachstrasse 28<br>
+                8037 Zürich-Wipkingen<br><br>
+                <a href="kontakt.html" class="btn-ghost" style="font-size: 0.8rem;">Anfahrt ansehen</a>
+              </address>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Tischwerk</a>
+          <p>Saisonales Quartier-Bistro in Zürich-Wipkingen. Ehrliche Küche, direkte Wege.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul role="list">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="speisekarte.html">Speisekarte</a></li>
+            <li><a href="reservierung.html">Reservierung</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Öffnungszeiten</h4>
+          <ul role="list">
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Mo: Ruhetag</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Di–Fr: 11:30–14:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Di–Fr: 18:00–22:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Sa: 18:00–23:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">So: 10:00–15:00 (Brunch)</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <address>
+            Röschibachstrasse 28<br>8037 Zürich<br><br>
+            <a href="tel:+41445678901">044 567 89 01</a><br>
+            <a href="mailto:hallo@tischwerk-zuerich.ch">hallo@tischwerk-zuerich.ch</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Tischwerk, Marco &amp; Nina Frei. Alle Rechte vorbehalten.</p>
+        <div class="footer-legal">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+
+  <style>
+    /* Fix two-column layout on mobile for reservierung page */
+    @media (max-width: 900px) {
+      .reservierung-layout {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+  <script>
+    // Apply responsive fix for reservation page layout
+    const layout = document.querySelector('.section .container > div[style*="grid-template-columns: 1fr 380px"]');
+    if (layout) {
+      layout.classList.add('reservierung-layout');
+      const mq = window.matchMedia('(max-width: 900px)');
+      function applyLayout(e) {
+        if (e.matches) {
+          layout.style.gridTemplateColumns = '1fr';
+          const sidebar = layout.children[1];
+          if (sidebar) sidebar.style.position = 'static';
+        } else {
+          layout.style.gridTemplateColumns = '1fr 380px';
+        }
+      }
+      mq.addEventListener('change', applyLayout);
+      applyLayout(mq);
+    }
+  </script>
+</body>
+</html>

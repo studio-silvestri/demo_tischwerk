@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tischwerk — Saisonales Bistro Zürich-Wipkingen</title>
+  <meta name="description" content="Tischwerk in Zürich-Wipkingen: Saisonale Bistro-Küche mit regionalen Produkten. Inhaber Marco & Nina Frei. Röschibachstrasse 28, 8037 Zürich.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Tischwerk — Saisonales Bistro Zürich-Wipkingen">
+  <meta property="og:description" content="Saisonal. Regional. Ehrlich. Bistro-Küche auf hohem Niveau in Zürich-Wipkingen.">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80">
+  <meta property="og:locale" content="de_CH">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Tischwerk",
+    "description": "Saisonales Quartier-Bistro in Zürich-Wipkingen. Wechselnde Karte, regionale Produkte, ehrliches Handwerk.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Röschibachstrasse 28",
+      "addressLocality": "Zürich",
+      "postalCode": "8037",
+      "addressCountry": "CH"
+    },
+    "telephone": "+41445678901",
+    "email": "hallo@tischwerk-zuerich.ch",
+    "url": "https://tischwerk-zuerich.ch",
+    "servesCuisine": "Saisonal, Regional, Bistro",
+    "menu": "speisekarte.html",
+    "priceRange": "$$",
+    "founder": [
+      {"@type": "Person", "name": "Marco Frei"},
+      {"@type": "Person", "name": "Nina Frei"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "11:30",
+        "closes": "14:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="index.html" class="nav-logo" aria-label="Tischwerk – Startseite">Tischwerk</a>
+
+        <ul class="nav-links" role="list">
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="speisekarte.html">Speisekarte</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+
+        <a href="reservierung.html" class="btn btn-outline nav-cta">Reservieren</a>
+
+        <button class="nav-hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <nav class="nav-mobile-menu" id="mobile-menu" aria-label="Mobile Navigation">
+    <a href="ueber-uns.html">Über uns</a>
+    <a href="speisekarte.html">Speisekarte</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="reservierung.html" class="btn btn-primary">Tisch reservieren</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-label="Hero">
+      <div
+        class="hero-bg"
+        style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80');"
+        role="img"
+        aria-label="Stimmungsvolles Bistro-Interieur im Abendlicht"
+      ></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-eyebrow">Zürich — Wipkingen</span>
+        <h1 class="hero-title">Tischwerk</h1>
+        <p class="hero-claim">Saisonal. Regional. Ehrlich.</p>
+        <p class="hero-subtitle">Bistro-Küche in Zürich-Wipkingen</p>
+
+        <div class="hero-divider" aria-hidden="true">
+          <div class="hero-divider-diamond"></div>
+        </div>
+
+        <a href="reservierung.html" class="btn btn-primary">Tisch reservieren</a>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <div class="hero-scroll-line"></div>
+        <span>Entdecken</span>
+      </div>
+    </section>
+
+    <!-- ===================== ÜBER UNS TEASER ===================== -->
+    <section class="section" id="ueber-uns-teaser">
+      <div class="container">
+        <div class="grid-2">
+          <div class="reveal">
+            <span class="section-label">Das Konzept</span>
+            <h2 class="section-title">Handwerk &amp; Leidenschaft</h2>
+            <div class="gold-line"></div>
+            <p style="margin-top: var(--space-md); margin-bottom: var(--space-md);">
+              Marco und Nina Frei haben Tischwerk 2021 mit einer klaren Vision eröffnet: Ehrliche Bistro-Küche auf hohem Niveau, die die Jahreszeiten widerspiegelt. Die Karte wechselt wöchentlich – was die Region hergibt, landet auf dem Teller.
+            </p>
+            <p style="margin-bottom: var(--space-lg); color: var(--text-muted);">
+              Keine langen Transportwege, kein Starkult. Nur gutes Handwerk, direkte Lieferwege zu lokalen Bauern und ein Lokal, in dem man sich wirklich wohlfühlt.
+            </p>
+            <a href="ueber-uns.html" class="btn btn-ghost">Mehr über uns</a>
+          </div>
+
+          <div class="reveal reveal-delay-2 img-zoom" style="height: 420px;">
+            <img
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80"
+              alt="Sorgfältig angerichtetes Saisonalgericht im Tischwerk"
+              loading="lazy"
+              width="800"
+              height="600"
+              style="width: 100%; height: 100%; object-fit: cover;"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WOCHENKARTE TEASER ===================== -->
+    <section class="section" style="background: var(--bg-surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: var(--space-xl);" class="reveal">
+          <span class="section-label">Mittagsmenü</span>
+          <h2 class="section-title">Diese Woche</h2>
+          <div class="gold-line gold-line--center"></div>
+          <p class="section-intro" style="margin: var(--space-sm) auto 0; text-align: center;">
+            Täglich frisch, wöchentlich neu — je nach dem, was Saison hat.
+          </p>
+        </div>
+
+        <div style="max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-xs);">
+          <div class="menu-teaser-card reveal reveal-delay-1">
+            <div>
+              <div class="menu-teaser-day">Dienstag</div>
+              <div class="menu-teaser-dish">Kürbissuppe / Geschmorte Pouletschenkel mit Wurzelgemüse</div>
+            </div>
+            <div class="menu-teaser-price">CHF 24.50</div>
+          </div>
+          <div class="menu-teaser-card reveal reveal-delay-2">
+            <div>
+              <div class="menu-teaser-day">Mittwoch</div>
+              <div class="menu-teaser-dish">Blattsalat, Ziegenkäse / Zander auf Linsen-Ragout</div>
+            </div>
+            <div class="menu-teaser-price">CHF 24.50</div>
+          </div>
+          <div class="menu-teaser-card reveal reveal-delay-3">
+            <div>
+              <div class="menu-teaser-day">Donnerstag</div>
+              <div class="menu-teaser-dish">Randen-Carpaccio / Rindsgulasch mit Spätzli</div>
+            </div>
+            <div class="menu-teaser-price">CHF 24.50</div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-xl);" class="reveal">
+          <p style="font-size: 0.85rem; color: var(--text-faint); font-style: italic; margin-bottom: var(--space-md);">
+            Wochenmenü inkl. Suppe oder Salat und Hauptgang
+          </p>
+          <a href="speisekarte.html" class="btn btn-outline">Ganze Speisekarte</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ÖFFNUNGSZEITEN ===================== -->
+    <section class="section" id="oeffnungszeiten">
+      <div class="container">
+        <div class="grid-2" style="gap: var(--space-xl);">
+          <div class="reveal">
+            <span class="section-label">Öffnungszeiten</span>
+            <h2 class="section-title">Wir freuen<br>uns auf euch</h2>
+            <div class="gold-line"></div>
+            <p style="margin-top: var(--space-md); color: var(--text-muted);">
+              Küche schliesst jeweils 30 Minuten vor Betriebsschluss. Für den Sonntagsbrunch empfehlen wir eine Tischreservation.
+            </p>
+            <a href="reservierung.html" class="btn btn-outline" style="margin-top: var(--space-lg);">Tisch reservieren</a>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <div class="hours-grid" style="max-width: none;">
+              <div class="hours-row">
+                <span class="hours-day">Montag</span>
+                <span class="hours-closed">Ruhetag</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Di – Fr</span>
+                <span class="hours-time">11:30–14:00 / 18:00–22:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Samstag</span>
+                <span class="hours-time">18:00–23:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Sonntag</span>
+                <span class="hours-time">10:00–15:00 (Brunch)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KARTE / LAGE ===================== -->
+    <section class="section section--tight" style="border-top: 1px solid var(--border);">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: var(--space-xl);" class="reveal">
+          <span class="section-label">Standort</span>
+          <h2 class="section-title">Röschibachstrasse 28</h2>
+          <div class="gold-line gold-line--center"></div>
+          <p class="section-intro" style="margin: var(--space-sm) auto 0; text-align: center; color: var(--text-muted);">
+            Mitten in Wipkingen — 5 Minuten zu Fuss vom Bahnhof. Tramhaltestelle Röschibachplatz direkt vor der Tür.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <iframe
+            class="maps-embed"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2701.5!2d8.530!3d47.389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479aa0a4d66c49b9%3A0x0!2sR%C3%B6schibachstrasse+28%2C+8037+Z%C3%BCrich!5e0!3m2!1sde!2sch!4v1"
+            width="100%"
+            height="380"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Standort Tischwerk, Röschibachstrasse 28, Zürich-Wipkingen"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Tischwerk</a>
+          <p>Saisonales Quartier-Bistro in Zürich-Wipkingen. Ehrliche Küche, direkte Wege.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram" tabindex="0">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook" tabindex="0">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul role="list">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="speisekarte.html">Speisekarte</a></li>
+            <li><a href="reservierung.html">Reservierung</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Öffnungszeiten</h4>
+          <ul role="list">
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Mo: Ruhetag</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Di–Fr: 11:30–14:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Di–Fr: 18:00–22:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">Sa: 18:00–23:00</li>
+            <li style="font-size: 0.82rem; color: var(--text-muted); padding: 2px 0;">So: 10:00–15:00 (Brunch)</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <address>
+            Röschibachstrasse 28<br>
+            8037 Zürich<br><br>
+            <a href="tel:+41445678901">044 567 89 01</a><br>
+            <a href="mailto:hallo@tischwerk-zuerich.ch">hallo@tischwerk-zuerich.ch</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Tischwerk, Marco &amp; Nina Frei. Alle Rechte vorbehalten.</p>
+        <div class="footer-legal">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
